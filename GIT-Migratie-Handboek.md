@@ -88,8 +88,7 @@ Git](http://code.google.com/p/tortoisegit/). Geen idee of het werkt.
 ### Linux gebruikers ###
 
 Gebruik de commandline of de egit Eclipse plugin. Voor de KDE gebruikers is er
-QGit en voor de Gnome gebruiker gitg. De eerste van deze ziet er aanmerkelijk
-beter uit dan de tweede.
+QGit en voor de Gnome gebruiker gitg of giggle. Van deze lijken QGit en giggle de beste.
 
 ### Release bouwers ###
 
