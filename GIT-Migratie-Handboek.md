@@ -25,11 +25,9 @@ Lees **dit document** voor je daadwerkelijk allerlei stappen onderneemt.
 Github account
 --------------
 
-Maak een github account aan, gebruik bij voorkeur je topicus email adres, of
-voeg je volledige (voornaam.achternaam@topicus.nl) email adres toe aan je
-account. Hiermee worden de commits die je doet aan je account gekoppeld.
+Maak een github account aan en zorg dat je volledige topicus email adres (voornaam.achternaam@topicus.nl) gekoppeld is, bij voorkeur door hem op te geven als primair adres. Hiermee worden de commits die je doet aan je account gekoppeld.
 
-Houd er rekening mee dat je slechts 1 (één) account rename mogelijkheid hebt.
+Kies als gebruikersnaam het liefst je eigen naam (voornaam, achternaam of combinatie). Dit is namelijk wat mensen zien als je commit. Houd er rekening mee dat je slechts 1 (één) account rename mogelijkheid hebt. Houdt het in ieder geval professioneel. De kans is groot dat er een relatie gelegd kan worden tussen je gebruikersnaam en Topicus Onderwijs.
 
 Gravatar
 --------
@@ -37,7 +35,7 @@ Gravatar
 Maak een [gravatar](http://gravatar.com) aan om deze (automatisch) aan je
 github account te linken. Een gravatar is een foto of andere afbeelding voor
 je online accounts. Deze dienst werkt op veel sociale netwerken, zoals
-github, ohloh, dzone, etc.
+github, ohloh, dzone, etc. Ook hier geldt: houdt het netjes.
 
 
 Project toekenning
@@ -67,7 +65,7 @@ Github geeft een aantal goede tips voor het installeren van de tools.
 Voor Eclipse gebruiker is er een online [handleiding voor
 EGit](http://wiki.eclipse.org/EGit/User_Guide) beschikbaar. Uit ervaring is
 gebleken dat de nightly versie van EGit beter is dan de stable 1.1. Rond 15-12
-zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt.
+zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt. Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 config staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
 ### Mac OS X gebruikers ###
 
