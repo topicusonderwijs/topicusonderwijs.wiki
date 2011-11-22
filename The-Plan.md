@@ -1,16 +1,20 @@
-Wat moet er allemaal gebeuren?
+## Tijdslijn
 
- * accounts aanmaken door medewerkers
- * accounts koppelen aan teams
- * projecten identificeren die over moeten
- * git mirrors voor alle projecten
- * projecten toekennen aan teams
- * kleine modules: vaste releases maken
- * release scripts aanpassen om git te gebruiken
- * jenkins fixen
- * merge commando uitpluizen voor terug mergen op branches
- * presentatie maken
- * presentatie geven
+12-05
+
+## Wat moet er allemaal gebeuren?
+
+ 1. accounts aanmaken door medewerkers
+ 1. accounts koppelen aan teams
+ 1. projecten identificeren die over moeten
+ 1. git mirrors voor alle projecten
+ 1. projecten toekennen aan teams
+ 1. kleine modules: vaste releases maken
+ 1. release scripts aanpassen om git te gebruiken
+ 1. jenkins fixen
+ 1. merge commando uitpluizen voor terug mergen op branches
+ 1. presentatie maken
+ 1. presentatie geven
 
 ### Cobra
 
