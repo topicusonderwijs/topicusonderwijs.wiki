@@ -1,7 +1,9 @@
 ## Tijdslijn
 
 11-22 Opzetten van The Plan
-12-05 Presentatie geven, subversion uitzetten
+12-01 Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten
+12-02 Presentatie maken
+12-05 Presentatie geven, subversion uitzetten, synchronisatie omdraaien
 
 ## Wat moet er allemaal gebeuren?
 
