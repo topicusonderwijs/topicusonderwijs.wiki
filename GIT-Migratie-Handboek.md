@@ -6,7 +6,7 @@ GIT migratie handboek
 2. Gravatar aanmaken
 3. Algemene instellingen
 4. Project toekenning
-5. Tools (git, eclipse)
+5. Tools (Git, Eclipse)
 
 Inlezen
 -------
