@@ -71,7 +71,7 @@ Als er een nieuw project wordt gemaakt, dan dient deze aan de [teams
 toegewezen](https://github.com/organizations/topicusonderwijs/teams) te
 worden zodat er aan gewerkt kan worden.
 
-Tools (git, eclipse)
+Tools (Git, Eclipse)
 --------------------
 
 De echte diehards (met een vengeance) leven vrij en gaan hard dood, maar
