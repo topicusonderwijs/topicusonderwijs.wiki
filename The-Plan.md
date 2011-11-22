@@ -1,6 +1,7 @@
 ## Tijdslijn
 
-12-05
+11-22 Opzetten van The Plan
+12-05 Presentatie geven, subversion uitzetten
 
 ## Wat moet er allemaal gebeuren?
 
@@ -15,6 +16,9 @@
  1. merge commando uitpluizen voor terug mergen op branches
  1. presentatie maken
  1. presentatie geven
+ 1. subversion uitzetten
+ 1. bepalen wat er met niet geconverteerde repos moet gebeuren
+ 1. synchronisatie met github omdraaien
 
 ### Cobra
 
