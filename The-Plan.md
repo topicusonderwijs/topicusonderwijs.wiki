@@ -2,10 +2,12 @@ Wat moet er allemaal gebeuren?
 
  * accounts aanmaken door medewerkers
  * accounts koppelen aan teams
+ * projecten identificeren die over moeten
  * git mirrors voor alle projecten
  * projecten toekennen aan teams
  * release scripts aanpassen om git te gebruiken
  * jenkins fixen
+ * merge commando uitpluizen voor terug mergen op branches
  * presentatie maken
  * presentatie geven
 
