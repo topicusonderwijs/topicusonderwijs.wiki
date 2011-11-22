@@ -30,6 +30,8 @@ Maak een github account aan en zorg dat je volledige topicus email adres (voorna
 
 Kies als gebruikersnaam het liefst je eigen naam (voornaam, achternaam of combinatie). Dit is namelijk wat mensen zien als je commit. Houd er rekening mee dat je slechts 1 (één) account rename mogelijkheid hebt. Houdt het in ieder geval professioneel. De kans is groot dat er een relatie gelegd kan worden tussen je gebruikersnaam en Topicus Onderwijs.
 
+Meld je account aan bij Emond of/en Martijn zodat die je kunnen toevoegen aan de Topicus Onderwijs organisatie.
+
 Gravatar
 --------
 
