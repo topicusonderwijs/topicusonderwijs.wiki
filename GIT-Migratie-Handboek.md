@@ -98,6 +98,13 @@ Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH
 
 Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 configuratie staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
+## EGit workflow
+
+Heb je EGit geinstalleerd ga je naar de github pagina van je project waarop je de git:// URL ziet van je project. Met de flash-button erachter kan je de locatie kopieren (klikken in het URL veld en Control-C werkt natuurlijk ook voor de techneuten hier). In Eclipse open je het "Git repositories" perspective en kies je "Clone a Git repository". De URL's worden dan automatisch in het dialoogvenster ingevuld. Hoewel je specifieke branches kan overnemen kan je ook gewoon alle branches klonen.
+Bij "Local destination" is het handig de lokale directory _in_ je workspace te kiezen (bv. /Users/pietje/workspace/projectnaam). De Eclipse mensen hebben hier iets op tegen maar hun redenering is vrij discutabel.
+Als het goed is wordt de Github repository nu gekloond naar je laptop.
+
+
 ### Mac OS X gebruikers ###
 
 Voor Mac gebruikers zijn er ongeveer 4 fatsoenlijke clients:
