@@ -13,7 +13,14 @@ Deze geconverteerde projecten kan je ook overzetten naar github.
 De volgende stappen moeten doorgelopen worden:
 
  1. creëer een **private** project op github onder het [topicusonderwijs account](https://github.com/organizations/topicusonderwijs/repositories/new)
+    Dit kan met het onderstaande commando (substitueer de parameters met jouw gegevens):
+
+        curl -u "USERNAME:PASSWORD" -X POST "https://api.github.com/orgs/topicusonderwijs/repos" -d "{\"name\":\"PROJECTNAME\",\"public\":false,\"team_id\":110175}"
+
  2. ken het team **builds** toe aan dit project
+
+        curl -u "USERNAME:PASSWORD" -X PUT "https://api.github.com/teams/109908/repos/topicusonderwijs/PROJECTNAME" -d ""
+
  3. voeg op `svn-onderwijs.topicus.local` in de file `/root/github-sync.sh` het te converteren project toe
  4. Start het script `/root/github-sync.sh` **[optioneel]**
 
