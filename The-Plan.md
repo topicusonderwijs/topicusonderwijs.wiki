@@ -1,6 +1,6 @@
 ## Tijdslijn
 
- * 11-22 Opzetten van The Plan, email rondsturen met verzoek voor accounts en projecten
+ * 11-22 <del>Opzetten van The Plan</del>, <del>email rondsturen met verzoek voor accounts en projecten</del>
  * 11-23
  * 11-24 Release scripts fixen, jenkins fixen, merge commits
  * 11-25
