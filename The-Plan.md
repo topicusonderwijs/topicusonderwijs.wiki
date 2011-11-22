@@ -1,6 +1,9 @@
 ## Tijdslijn
 
- * 11-22 Opzetten van The Plan
+ * 11-22 Opzetten van The Plan, email rondsturen met verzoek voor accounts en projecten
+ * 11-24 Release scripts fixen, jenkins fixen, merge commits
+ * 11-28 Releases maken voor kleine modules, importeren op github
+ * 11-29 Reminder email met verzoek voor accounts en projecten
  * 12-01 Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten
  * 12-02 Presentatie maken
  * 12-05 Presentatie geven, subversion uitzetten, synchronisatie omdraaien
@@ -21,6 +24,7 @@
  1. subversion uitzetten
  1. bepalen wat er met niet geconverteerde repos moet gebeuren
  1. synchronisatie met github omdraaien
+ 1. readonly projecten op subversion (tijdelijk)
 
 ### Cobra
 
