@@ -5,6 +5,7 @@ Wat moet er allemaal gebeuren?
  * projecten identificeren die over moeten
  * git mirrors voor alle projecten
  * projecten toekennen aan teams
+ * kleine modules: vaste releases maken
  * release scripts aanpassen om git te gebruiken
  * jenkins fixen
  * merge commando uitpluizen voor terug mergen op branches
