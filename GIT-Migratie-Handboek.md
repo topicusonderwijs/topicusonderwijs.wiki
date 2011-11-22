@@ -83,10 +83,18 @@ Github geeft een aantal goede tips voor het installeren van de tools.
  * [Linux](http://help.github.com/linux-set-up-git)
  * [Windows](http://help.github.com/win-set-up-git)
 
+### Eclipse gebruikers (Linux, Mac, Windows, HP-UX, whatever) ###
+
 Voor Eclipse gebruiker is er een online [handleiding voor
 EGit](http://wiki.eclipse.org/EGit/User_Guide) beschikbaar. Uit ervaring is
 gebleken dat de nightly versie van EGit beter is dan de stable 1.1. Rond 15-12
-zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt. Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 config staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
+zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt. 
+
+EGit nightly is te installeren door http://download.eclipse.org/egit/updates-nightly toe te voegen als software update locatie en daarna EGit te installeren/updaten.
+
+Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH "home" directory hetzelfde is als die je voor Putty of andere SSH tools gebruikt. Op de "key management" tab kan je ook nieuwe sleutelparen genereren.
+
+Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 configuratie staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
 ### Mac OS X gebruikers ###
 
@@ -101,10 +109,8 @@ Voor zover bekend, wordt de aanschaf van software niet vergoed.
 
 ### Windows gebruikers ###
 
-Als je Eclipse gebruikt, installeer dan de [egit
-plugin](http://wiki.eclipse.org/EGit/User_Guide) (standaard meegeleverd bij
-Eclipse 3.7R1). Er is ook [Tortoise
-Git](http://code.google.com/p/tortoisegit/). Geen idee of het werkt.
+Gebruik EGit.
+Er is ook [Tortoise Git](http://code.google.com/p/tortoisegit/). Geen idee of het werkt.
 
 ### Linux gebruikers ###
 
