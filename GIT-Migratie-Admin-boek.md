@@ -21,7 +21,7 @@ De volgende stappen moeten doorgelopen worden:
 
         curl -u "USERNAME:PASSWORD" -X PUT "https://api.github.com/teams/109908/repos/topicusonderwijs/PROJECTNAME" -d ""
 
- 3. voeg op `svn-onderwijs.topicus.local` in de file `/root/github-sync.sh` het te converteren project toe
+ 3. voeg op `svn-onderwijs.topicus.local` in de file `/root/github-projects.txt` het te converteren project toe
  4. Start het script `/root/github-sync.sh` **[optioneel]**
 
 Indien je stap 2 niet uitvoert kan de import niet plaatsvinden. Stap 4 is optioneel, aangezien het script automatisch elke 10 minuten wordt gedraaid.
