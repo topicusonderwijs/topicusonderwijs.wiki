@@ -94,7 +94,7 @@ zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt.
 
 EGit nightly is te installeren door http://download.eclipse.org/egit/updates-nightly toe te voegen als software update locatie en daarna EGit te installeren/updaten.
 
-Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH "home" directory hetzelfde is als die je voor Putty of andere SSH tools gebruikt. Op de "key management" tab kan je ook nieuwe sleutelparen genereren.
+Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH "home" directory hetzelfde is als die je voor Putty of andere SSH tools gebruikt (bijvoorbeeld Eclipse's standaard 'ssh' in Git's '.ssh' veranderen).  Op de "key management" tab kan je ook nieuwe sleutelparen genereren.
 
 Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 configuratie staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
