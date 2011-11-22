@@ -4,8 +4,9 @@ GIT migratie handboek
 0. Inlezen
 1. Github account opzetten
 2. Gravatar aanmaken
-3. Project toekenning
-4. Tools (git, eclipse)
+3. Algemene instellingen
+4. Project toekenning
+5. Tools (git, eclipse)
 
 Inlezen
 -------
@@ -37,6 +38,26 @@ github account te linken. Een gravatar is een foto of andere afbeelding voor
 je online accounts. Deze dienst werkt op veel sociale netwerken, zoals
 github, ohloh, dzone, etc. Ook hier geldt: houdt het netjes.
 
+Algemene instellingen
+---------------------
+
+Voor het correct gebruik van git zijn een aantal instellingen noodzakelijk:
+
+### OS X ###
+
+Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
+
+    git config --global core.autocrlf input
+
+### Linux ###
+
+Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
+
+    git config --global core.autocrlf input
+
+### Windows ###
+
+Nog geen specifieke commando's die je moet uitvoeren.
 
 Project toekenning
 ------------------
