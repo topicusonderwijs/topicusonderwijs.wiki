@@ -6,7 +6,7 @@
  * 11-25
  * 11-28 Releases maken voor kleine modules, importeren op github
  * 11-29 Reminder email met verzoek voor accounts en projecten
- * 11-30
+ * 11-30 Mail met clone opdracht
  * 12-01 Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten
  * 12-02 Presentatie maken
  * 12-05 Presentatie geven, subversion uitzetten, synchronisatie omdraaien
