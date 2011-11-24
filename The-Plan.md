@@ -2,7 +2,7 @@
 
  * 11-22 <del>Opzetten van The Plan</del>, <del>email rondsturen met verzoek voor accounts en projecten</del>
  * 11-23
- * 11-24 Release scripts fixen, jenkins fixen, merge commits
+ * 11-24 <del>Release scripts fixen</del>, jenkins fixen, merge commits
  * 11-25
  * 11-28 Releases maken voor kleine modules, importeren op github
  * 11-29 Reminder email met verzoek voor accounts en projecten
