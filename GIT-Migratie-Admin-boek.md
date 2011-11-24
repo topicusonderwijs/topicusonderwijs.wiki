@@ -10,21 +10,34 @@ Deze geconverteerde projecten kan je ook overzetten naar github.
 
 ## Overzetten project
 
-De volgende stappen moeten doorgelopen worden:
+Voer het script `migrate-project.sh` in de root home directory uit. Dit script vraagt naar welk project je wilt migreren, en of het project moet blijven syncen met SVN en om je username/password van github. 
 
- 1. creëer een **private** project op github onder het [topicusonderwijs account](https://github.com/organizations/topicusonderwijs/repositories/new)
-    Dit kan met het onderstaande commando (substitueer de parameters met jouw gegevens):
+Het script creëert het project op github, voegt het toe aan de juiste teams en voert de eerste synchronisatie uit. Daarna wordt het project toegevoegd aan de lijsten van gemigreerde projecten.
 
-        curl -u USERNAME -X POST "https://api.github.com/orgs/topicusonderwijs/repos" -d "{\"name\":\"PROJECTNAME\",\"public\":false,\"team_id\":110175}"
+    [root@sensei ~]# ./migrate-project.sh 
+    De lijst van nog niet geconverteerde projecten:
+    
+    12arte-schermen	5minping	alluris-schermen	atvo-mobile	atvo-ouders	atvo-rooster	based	basispoort
+    bloemendal	brinwebservice	cursus	daft	dashboard-config	dumpmanager	eldlib	elferink
+    facturatielib	freemarker	grimstad	heet	hoeve	htmlprintprogram	ibgverzuimloket	iris
+    irisincidentkoppeling	iris-mobile	jasperservlet	jjdijkstra	kirchjunger	kneijnsberg	kool	kvgo
+    leertaken	limburg	lovink	maverick	mobieletoetsing	mobielewebserviceskoppeling	not	onderwijsbrug
+    openid4java	ottenhof	papegaaij	passepartout	pgn-scan	pgn-scan-conformiteit	pgn-scan-webservice-stub	presto-koppeling
+    proeftuin	profit-webservices	prosco	prosco-reportal	requestlog-parser	roelofswaard	rummler	rvc
+    schulenburg	somi-app	soundscape	steenbeeke	taalintensief	takeiteasy	thema2	tip
+    tmverwijzer	topicus-parent	topicuswebsite	tripleapoc	twilight	unconverted	vandenbrink	veenstra
+    vsv-webservices	wicket-calendar	wicket-jquery	wicket-openid	wicket-planning	wiquery	wsns	zienvo
+    zorgplatform	zorgplatform-schermen	 
+     
+    Welke wil je overzetten? kvgo
+    Wil je deze automatisch laten syncen? [leeg = ja] ja
+    Wat is jouw github gebruikernaam? dashorst
+    Wat is jouw github password? 
 
- 2. ken het team **builds** toe aan dit project
+De bestanden die relevant zijn na het script gedraaid heeft:
 
-        curl -u USERNAME -X PUT "https://api.github.com/teams/109908/repos/topicusonderwijs/PROJECTNAME" -d ""
-
- 3. voeg op `svn-onderwijs.topicus.local` in de file `/root/github-projects.txt` het te converteren project toe
- 4. Start het script `/root/github-sync.sh` **[optioneel]**
-
-Indien je stap 2 niet uitvoert kan de import niet plaatsvinden. Stap 4 is optioneel, aangezien het script automatisch elke 10 minuten wordt gedraaid.
+ * `github-projects.txt` bestand met projecten die gesynced moeten worden
+ * `github-unsynced.txt` bestand met projecten die **niet** gesynced moeten worden
 
 ## Autorisatie structuur
 
