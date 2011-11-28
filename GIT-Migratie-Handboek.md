@@ -45,6 +45,12 @@ Algemene instellingen
 
 Voor het correct gebruik van git zijn een aantal instellingen noodzakelijk:
 
+### Algemeen ###
+
+Het volgende commando zorgt dat een pull standaard een rebase doet, in plaats van een merge. Dit voorkomt de zogenaamde 'diamonds' in de history van een project en sluit beter aan bij de manier waarop wij met git werken:
+
+    git config --global branch.autosetuprebase always
+
 ### OS X ###
 
 Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
