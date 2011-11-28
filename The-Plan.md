@@ -4,7 +4,7 @@
  * 11-23
  * 11-24 <del>Release scripts fixen</del>, jenkins fixen, merge commits
  * 11-25
- * 11-28 Releases maken voor kleine modules, importeren op github
+ * 11-28 <del>Releases maken voor kleine modules, importeren op github</del>
  * 11-29 Reminder email met verzoek voor accounts en projecten
  * 11-30 Mail met clone opdracht
  * 12-01 Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten
@@ -18,8 +18,8 @@
  1. projecten identificeren die over moeten
  1. git mirrors voor alle projecten
  1. projecten toekennen aan teams
- 1. kleine modules: vaste releases maken
- 1. release scripts aanpassen om git te gebruiken
+ 1. <del>kleine modules: vaste releases maken</del>
+ 1. <del>release scripts aanpassen om git te gebruiken</del>
  1. jenkins fixen
  1. merge commando uitpluizen voor terug mergen op branches
  1. presentatie maken
