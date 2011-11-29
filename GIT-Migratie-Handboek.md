@@ -51,7 +51,7 @@ Het volgende commando zorgt dat een pull standaard een rebase doet, in plaats va
 
     git config --global branch.autosetuprebase always
 
-Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge' als standaard operatie bij pull. Dit kun je per branch corrigeren met het volgende commando:
+Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge' als standaard operatie bij pull. Dit kun je per branch corrigeren met het volgende commando, in de directory van de repository:
 
     git config branch.<branchnaam>.rebase true
 
