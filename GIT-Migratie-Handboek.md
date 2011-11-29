@@ -51,6 +51,12 @@ Het volgende commando zorgt dat een pull standaard een rebase doet, in plaats va
 
     git config --global branch.autosetuprebase always
 
+Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge' als standaard operatie bij pull. Dit kun je per branch corrigeren met het volgende commando:
+
+    git config branch.<branchnaam>.rebase true
+
+In EGit kun je dit vinden in de repository view, onder properties.
+
 ### OS X ###
 
 Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
