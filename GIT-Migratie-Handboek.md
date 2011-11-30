@@ -51,6 +51,9 @@ Het volgende commando zorgt dat een pull standaard een rebase doet, in plaats va
 
     git config --global branch.autosetuprebase always
 
+Deze instelling kun je in EGit vinden onder Preferences > Team > Git > Configuration > tab User Settings.
+Voeg hier met New Entry... hier een key/value pair toe. Key: branch.autosetuprebase en value: always.
+
 Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge' als standaard operatie bij pull. Dit kun je per branch corrigeren met het volgende commando, in de directory van de repository:
 
     git config branch.<branchnaam>.rebase true
