@@ -124,6 +124,7 @@ Dit is het moment om "mvn eclipse:eclipse" uit te voeren op je vers uitgecheckte
 
 Hierna kan je de subprojecten importeren door in Eclipse File->Import / Git->Projects from Git te kiezen. Kies je repository (is er maar 1 als je deze documentatie nodig hebt) en Import existing projects. Je krijgt nu je modules te zien waarna een druk op "Finish" je een werkend project zou moeten opleveren.
 
+Als je ook de 'root' folder van je project in Eclipse wilt hebben om bij een multi-module project de root pom te kunnen bewerken die je het volgende. Ga naar File->New->Project en in de wizard kies je General->Project. Als project name geef je de foldernaam op van de git clone. Je hebt nu een Eclipse project voor de root folder van je project, helaas is het geen git project, dus verwijder het net aangemaakte project (niet alle files verwijderen). Nu kun je via File->Import->Git de root folder als project importeren.
 
 ### Mac OS X gebruikers ###
 
