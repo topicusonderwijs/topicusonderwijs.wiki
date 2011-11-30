@@ -5,7 +5,7 @@
  * 11-24 <del>Release scripts fixen</del>, jenkins fixen, merge commits
  * 11-25
  * 11-28 <del>Releases maken voor kleine modules, importeren op github</del>
- * 11-29 Reminder email met verzoek voor accounts en projecten
+ * 11-29 <del>Reminder email met verzoek voor accounts en projecten</del>
  * 11-30 Mail met clone opdracht
  * 12-01 Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten
  * 12-02 Presentatie maken
