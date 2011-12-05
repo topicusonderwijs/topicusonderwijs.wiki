@@ -26,7 +26,7 @@
  1. <del>presentatie geven</del>
  1. <del>subversion uitzetten</del>
  1. bepalen wat er met niet geconverteerde repos moet gebeuren
- 1. synchronisatie met github omdraaien
+ 1. <del>synchronisatie met github omdraaien</del>
  1. <del>readonly projecten op subversion (tijdelijk)<del>
 
 ### Cobra
