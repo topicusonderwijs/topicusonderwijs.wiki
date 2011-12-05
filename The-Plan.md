@@ -9,14 +9,14 @@
  * 11-30 <del>Mail met clone opdracht</del>
  * 12-01 <del>Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten</del>
  * 12-02 <del>Presentatie maken</del>
- * 12-05 <del>Presentatie geven</del>, <del>subversion uitzetten</del>, synchronisatie omdraaien
+ * 12-05 <del>Presentatie geven</del>, <del>subversion uitzetten</del>, <del>synchronisatie omdraaien</del>
 
 ## Wat moet er allemaal gebeuren?
 
  1. <del>accounts aanmaken door medewerkers</del>
  1. <del>accounts koppelen aan teams</del>
  1. <del>projecten identificeren die over moeten</del>
- 1. git mirrors voor alle projecten
+ 1. <del>git mirrors voor alle projecten</del>
  1. <del>projecten toekennen aan teams</del>
  1. <del>kleine modules: vaste releases maken</del>
  1. <del>release scripts aanpassen om git te gebruiken</del>
