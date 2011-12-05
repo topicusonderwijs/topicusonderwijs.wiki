@@ -9,7 +9,7 @@
  * 11-30 <del>Mail met clone opdracht</del>
  * 12-01 <del>Laatste gebruikers aangemaakt (deadline), overzetten laatste projecten</del>
  * 12-02 <del>Presentatie maken</del>
- * 12-05 Presentatie geven, subversion uitzetten, synchronisatie omdraaien
+ * 12-05 <del>Presentatie geven</del>, <del>subversion uitzetten</del>, synchronisatie omdraaien
 
 ## Wat moet er allemaal gebeuren?
 
@@ -23,8 +23,8 @@
  1. jenkins fixen
  1. merge commando uitpluizen voor terug mergen op branches
  1. <del>presentatie maken</del>
- 1. presentatie geven
- 1. subversion uitzetten
+ 1. <del>presentatie geven</del>
+ 1. <del>subversion uitzetten</del>
  1. bepalen wat er met niet geconverteerde repos moet gebeuren
  1. synchronisatie met github omdraaien
  1. <del>readonly projecten op subversion (tijdelijk)<del>
@@ -37,7 +37,7 @@
 
 ### Iridium
 
- * release scripts aanpassen om git te gebruiken
+ * <del>release scripts aanpassen om git te gebruiken</del>
  * <del>maven buildnumber plugin</del>
 
 ### Parnassys
