@@ -134,6 +134,7 @@ Voor Mac gebruikers zijn er ongeveer 4 fatsoenlijke clients:
  * [Source Tree](http://www.sourcetreeapp.com/) gratis, en kan mercurial, subversion en git aan
  * [Github](http://mac.github.com/) gratis, goede integratie met github, behoorlijk basic
  * [GitX](http://gitx.frim.nl/) gratis, WYPFIWYG (what you pay for is what you get)
+ * [Gitbox] (http://gitboxapp.com/) kost geld maar ziet er goed uit
 
 Voor zover bekend, wordt de aanschaf van software niet vergoed.
 
