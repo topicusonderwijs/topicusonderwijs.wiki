@@ -16,7 +16,7 @@ installeren van Git tools, en het aanmaken van een github account. Deze zijn bes
 
  * [OS X](http://help.github.com/mac-set-up-git/)
  * [Linux](http://help.github.com/linux-set-up-git)
- * [Windows](http://help.github.com/win-set-up-git)
+ * [Windows](http://help.github.com/win-set-up-git) Bij stap-7, kies je 'Checkout-as-is, Commit-as-is', zie ook hier onder.
 
 Lees deze gidsen door voor je verder gaat in dit document (je hoeft niet
 alledrie de gidsen door te lezen, enkel de voor jou relevante).
@@ -60,21 +60,12 @@ Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge'
 
 In EGit kun je dit vinden in de repository view, onder properties.
 
-### OS X ###
-
-Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
-
-    git config --global core.autocrlf input
-
-### Linux ###
-
-Voer het volgende commando uit, anders krijg je `^M` karakters bij het bekijken van de verschillen tussen jouw aanpassingen en wat er in de repo staat.
-
-    git config --global core.autocrlf input
-
 ### Windows ###
 
-Nog geen specifieke commando's die je moet uitvoeren.
+Voer de volgende commando uit, anders heb je kans dat deze opties verkeerd staan, waardoor EGit EOLs verkeerd commit.
+
+    git config --system --unset core.autocrlf
+    git config --global --unset core.autocrlf
 
 Project toekenning
 ------------------
