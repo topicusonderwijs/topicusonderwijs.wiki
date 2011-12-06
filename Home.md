@@ -2,6 +2,7 @@
 
 Hieronder een overzicht van de wiki paginas die mogelijkerwijs handig zijn bij het gebruik van github door Topicus Onderwijs medewerkers.
 
+ * [GIT Presentatie van Emond en Martijn](https://github.com/topicusonderwijs/topicusonderwijs.github.com/raw/master/gitmigratie/gitmigratie.pdf)
  * [GIT Migratie voor ontwikkelaars](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/GIT-Migratie-Handboek)
  * [GIT Migratie voor admins](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/GIT-Migratie-Admin-boek)
  * [Migratie Plan](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/The-Plan)
