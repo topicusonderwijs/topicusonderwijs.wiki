@@ -100,7 +100,7 @@ zou 1.2 uit moeten komen, wellicht dat hier dan verandering in komt.
 
 EGit nightly is te installeren door http://download.eclipse.org/egit/updates-nightly toe te voegen als software update locatie en daarna EGit te installeren/updaten (zowel team provider als jgit installeren / aanvinken).
 
-Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH "home" directory hetzelfde is als die je voor Putty of andere SSH tools gebruikt (bijvoorbeeld Eclipse's standaard 'ssh' in Git's '.ssh' veranderen).  Op de "key management" tab kan je ook nieuwe sleutelparen genereren.
+Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH "home" directory verwijst naar de directory die door de SSH van Git gebruikt wordt. Onder windows betekent dit meestal dat je de standaard 'ssh' in moet veranderen in '.ssh'.
 
 Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 configuratie staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
@@ -110,6 +110,8 @@ Heb je EGit geinstalleerd ga je naar de github pagina van je project waarop je d
 
 Bij "Local destination" is het handig de lokale directory _in_ je workspace te kiezen (bv. /Users/pietje/workspace/projectnaam). De Eclipse mensen hebben hier iets op tegen maar hun redenering is vrij discutabel.
 Als het goed is wordt de Github repository nu gekloond naar je laptop en wordt de "master" (vergelijkbaar met SVN trunk) branch als werkkopie beschikbaar.
+
+Na het clonen dien je de 'branch.master.rebase' configuratie optie op true te zetten. Dit doe via de properties van de repository (rechter muisknop). (zie https://bugs.eclipse.org/bugs/show_bug.cgi?id=345536 voor de reden)
 
 Dit is het moment om "mvn eclipse:eclipse" uit te voeren op je vers uitgecheckte project.
 
