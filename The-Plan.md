@@ -7,7 +7,7 @@
  1. <del>projecten toekennen aan teams</del>
  1. <del>kleine modules: vaste releases maken</del>
  1. <del>release scripts aanpassen om git te gebruiken</del>
- 1. jenkins fixen
+ 1. <del>jenkins fixen</del>
  1. merge commando uitpluizen voor terug mergen op branches
  1. <del>presentatie maken</del>
  1. <del>presentatie geven</del>
