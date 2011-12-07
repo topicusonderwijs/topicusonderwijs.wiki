@@ -108,7 +108,7 @@ Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij
 
 Onze svn-onderwijs server is heringericht als mirror van GitHub, en is aanzienlijk sneller. Je kunt hier echter niet naartoe pushen, dus kun je het alleen gebruiken om initieel van te clonen. Om bijvoorbeeld EduArte te clonen vanaf svn-onderwijs voor je de volgende commando's uit:
 
-    git clone git://svn-onderwijs/github/eduarte
+    git clone git://svn-onderwijs/github/eduarte.git
     cd eduarte
     git remote set-url origin git@github.com:topicusonderwijs/eduarte.git
     git fetch origin
