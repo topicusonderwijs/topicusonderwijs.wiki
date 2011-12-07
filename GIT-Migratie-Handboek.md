@@ -104,6 +104,15 @@ Controleer in het preferences->General->Network Connections->SSH2 menu of je SSH
 
 Als je een 'Auth fail' foutmelding krijgt, controlleer dan of je private key bij de SSH2 configuratie staat. Soms kan het nodig zijn om de GIT_SSH env var te laten wijzen naar je ssh binary.
 
+**Snel clonen van onze interne mirror**
+
+Onze svn-onderwijs server is heringericht als mirror van GitHub, en is aanzienlijk sneller. Je kunt hier echter niet naartoe pushen, dus kun je het alleen gebruiken om initieel van te clonen. Om bijvoorbeeld EduArte te clonen vanaf svn-onderwijs voor je de volgende commando's uit:
+
+  git clone git://svn-onderwijs/github/eduarte
+  cd eduarte
+  git remote set-url origin git@github.com:topicusonderwijs/eduarte.git
+  git fetch origin
+
 **EGit workflow**
 
 Heb je EGit geinstalleerd ga je naar de github pagina van je project waarop je de git:// URL ziet van je project. Met de flash-button erachter kan je de locatie kopieren (klikken in het URL veld en Control-C werkt natuurlijk ook voor de techneuten hier). In Eclipse open je het "Git Repository Exploring" perspective en kies je "Clone a Git repository". De URL's worden dan automatisch in het dialoogvenster ingevuld. De username in dit dialoogvenster moet "git" zijn, zonder password; gebruik dus niet je github-credentials. Hoewel je specifieke branches kan overnemen kan je ook gewoon alle branches klonen.
