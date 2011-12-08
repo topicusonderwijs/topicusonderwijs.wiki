@@ -58,7 +58,7 @@ Heb je al projecten gecloned voordat je deze optie gezet hebt, dan staat 'merge'
 
     git config branch.<branchnaam>.rebase true
 
-In EGit kun je dit vinden in de repository view, onder properties.
+In EGit kun je dit vinden in de Git repository view, onder properties. Hier kan je met New Entry het key/value pair branch.<branchnaam>.rebase / true toevoegen. Als je een branchnaam hebt met puntjes erin dan kun je dit niet via EGit doen (die accepteert maar twee puntjes in de property name) dus dan moet je het via de (GitBash) commandline doen.
 
 ### Windows ###
 
