@@ -1,6 +1,25 @@
 Deze pagina biedt een overzicht van de presentaties die als onderdeel van de drie-wekelijkse 'Tijd voor inhoud'-sessies vertoond of gegeven zijn.
 
 <table>
+<tbody>
+        <tr>
+            <td rowspan="4">14 augustus 2012</td>
+            <td colspan="2">
+                <h6>Pentest en ARP-spoofing</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">1. Presentatie door Michiel over hoe een penetratietest wordt uitgevoerd. 2. Infovideo over ARP-spoofing Demostratie ARP-spoofing op een live accesspoint. In navolging van de presentatie van Michiel heb ik een omgeving opgezet waar geinteresseerden een tiental challenges kunnen aangaan mbt de owasp top10. Ze zijn leuk, maar niet echt een representatieve afspiegeling van de door ons ontwikkelde applicaties. Gewoon voor fun dus!</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://hackademic.topicusini.nl/">http://hackademic.topicusini.nl/</a>
+            </td>
+            <td>
+                <i>Wouter van der Veer & Michiel Korthuis</i>
+            </td>
+        </tr>
+    </tbody>    
     <tbody>
         <tr>
             <td rowspan="4">24 juli 2012</td>
