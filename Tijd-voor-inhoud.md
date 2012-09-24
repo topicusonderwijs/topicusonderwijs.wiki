@@ -3,6 +3,25 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">24 september 2012</td>
+            <td colspan="2">
+                <h6>The Mobile App Smackdown: Native Apps vs. The Mobile Web</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Mobile is the next big thing and your company needs to there. But what does there actually entail? Should you build a native app? On which platforms? Do you have the skills for that? What about the web? Can you deliver an awesome experience using nothing but a mobile web browser? This talk will help you navigate these treacherous waters. We'll discuss the pros and cons of the various approaches and give you a framework for choosing.</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://vimeo.com/49458020">http://vimeo.com/49458020</a>
+            </td>
+            <td>
+                <i>Nathaniel Schutta</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">14 augustus 2012</td>
             <td colspan="2">
                 <h6>Pentest en ARP-spoofing</h6>
