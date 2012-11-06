@@ -3,6 +3,25 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">6 november 2012</td>
+            <td colspan="2">
+                <h6>REST in Practice</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">In this talk we'll show how to implement business workflows and common patterns like event-driven computing. We'll see how many common-sense distributed systems principles and best practices are inverted as we design to increase surface area, scale, improve availability and compose services.</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://vimeo.com/41763224">http://vimeo.com/41763224</a>
+            </td>
+            <td>
+                <i>Jim Webber</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">24 september 2012</td>
             <td colspan="2">
                 <h6>The Mobile App Smackdown: Native Apps vs. The Mobile Web</h6>
