@@ -3,6 +3,27 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">17 december 2012</td>
+            <td colspan="2">
+                <h6>Real Agile: How Real Tests Lead to Real Progress</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Unit tests are programmer's best friend, but relying on them exclusively gives an illusion of overall system integrity. At some level, we need to verify how our components integrate and ensure unexpected behavior does not creep in when we shift the application into the target runtime. It all amounts to whether your application is providing the end user what he or she is really needs (tire swing) instead of what anyone thinks they need. How can we save our users from frustration, keep the fail whale at bay and communicate with stakeholders that the requirements are being met?
+We'll show you how the Arquillian testing platform can give you these guarantees by driving agile development. We'll explore the concepts of BDD and ATDD together using a powerful trio of testing frameworks: Arquillian, WebDriver and Thucydides. Rather than just test cases, you'll build higher-level, end-to-end functional behavior using reusable web test components and following a clear "given, when, then" perspective. The result: cleaner, clearer tests that both validate your requirements and document your system behavior.
+Testing behaviors has never been so easy, and so real! If you care about quality of your software you definitely shouldn't miss this talk!</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://vimeo.com/49484334">http://vimeo.com/49484334</a>
+            </td>
+            <td>
+                <i>Aslak Knutsen & Bartosz Majsak</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">6 november 2012</td>
             <td colspan="2">
                 <h6>REST in Practice</h6>
