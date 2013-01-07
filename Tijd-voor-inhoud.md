@@ -3,6 +3,25 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">7 januari 2013</td>
+            <td colspan="2">
+                <h6>Postgres Demystified</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Craig Kerstiens presents the history of Postgres, the basics of developing with Postgres, notes on its performance, and tips on querying it. </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://www.infoq.com/presentations/Postgres-Introduction">http://www.infoq.com/presentations/Postgres-Introduction</a>
+            </td>
+            <td>
+                <i>Craig Kerstiens</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">17 december 2012</td>
             <td colspan="2">
                 <h6>Real Agile: How Real Tests Lead to Real Progress</h6>
