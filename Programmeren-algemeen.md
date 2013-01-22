@@ -23,19 +23,19 @@ Als je ontdekt dat een functie of klasse een slechte naam heeft (meestal doordat
 
 ### organisatie code
 De beste plaats voor functionaliteit is vaak in een bijbehorend object. Voor de meeste soorten standaardfunctionaliteit wordt er een duidelijke organisatie van objecten gebruikt (die ook wordt weerspiegeld in de klassenaam):
- 
-betreft velden en hun waarden   Entiteit 
-betreft entiteiten  	bijbehorende (Hibernate)DataAccessHelper & ZoekFilter
-betreft pagina's	Page (of)Panel
-- EduArteDataPanel voor inhoud (tabel)
-- ZoekFilterPanel voor bijbehorend zoekfilter
-- (anders een eigen panel) 
-betreft langere taken (qua code / tijd)
-- met meerdere entiteiten
-- met een enkele entiteit
-
-	
-in een Job en Jobrun
-in een aparte klasse (niet op de pagina) 
-betreft controle van waarden 	in een validator (als nested of aparte klasse)
+<table>
+<tr><th>velden en hun waarden</th><th>Entiteit</th></tr> 
+<tr><td>entiteiten</td><td>bijbehorende (Hibernate)DataAccessHelper & ZoekFilter</td></tr>
+<tr><td>pagina's</td><td>Page (of)Panel<br>
+- CustomDataPanel voor inhoud (tabel)<br>
+- ZoekFilterPanel voor bijbehorend zoekfilter<br>
+- (anders een eigen panel)<br>
+</td></tr>
+<tr><td>langere taken (qua code / tijd)<br>
+- met meerdere entiteiten<br>
+- met een enkele entiteit<br></td>
+<td>in een Job en Jobrun<br>
+in een aparte klasse (niet op de pagina)</td></tr>
+<tr><td>controle van waarden</td><td>in een validator (als nested of aparte klasse)</td></tr>
+</table>
 
