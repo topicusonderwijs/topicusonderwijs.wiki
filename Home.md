@@ -14,5 +14,4 @@
 
 # Cobra
 
-# Tijd voor inhoud
- * [Tijd voor inhoud](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Tijd-voor-inhoud)
+# [Tijd voor inhoud](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Tijd-voor-inhoud)
