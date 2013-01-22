@@ -3,7 +3,7 @@
 Qua stijl is er één hoofdregel; volg de stijlgids. Als het goed is staat alles wat je weten wilt daarin.
 Voor het overzicht en gemak hier een aantal punten op een rijtje.
 1. waar hoort, programmeer-wise, de opmaak thuis (in de CSS!)
-2. waar plaats je componenten en hoe laat je ze eruit zien
+1. waar plaats je componenten en hoe laat je ze eruit zien
 
 Bij voorkeur gebruik je opmaak die er al is.
 Als je toch styling toevoegt, dan bij voorkeur in de css (dan is het ook te onderhouden voor onze ontwerpers).
