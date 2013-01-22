@@ -10,7 +10,7 @@
 
 # [Git](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Git)
 
-# Nieuwe medewerker
+# [Nieuwe medewerker](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Nieuwe-medewerker)
 
 # Cobra
 
