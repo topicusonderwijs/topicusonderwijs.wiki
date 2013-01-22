@@ -5,7 +5,7 @@
 
 ## schone code
 
-## commentaar
+### commentaar
 Op de volgende plaatsen is commentaar essentieel:
 *    bij interfaces 
      wat moeten functies doen?
@@ -16,12 +16,12 @@ Op de volgende plaatsen is commentaar essentieel:
 *    bij functies die langer zijn dan (ca) 30 regels 
      wat is de flow van wat er in die functie gebeurt?
 
-## naamgeving
+### naamgeving
 Een goede functie/klassenaam maakt duidelijk welke functionaliteit een functie/klasse heeft - zonder meer of minder functionaliteit te suggereren dan de functie/klasse daadwerkelijk heeft.
 Als er geen naam is die die functionaliteit op die manier omschrijft, kun je door commentaar toe te voegen toch aangeven wat de functie/klasse doet.
 Als je ontdekt dat een functie of klasse een slechte naam heeft (meestal doordat hij niet doet wat je verwacht), schroom dan niet om de naam te wijzigen of commentaar toe te voegen.
 
-## organisatie code
+### organisatie code
 De beste plaats voor functionaliteit is vaak in een bijbehorend object. Voor de meeste soorten standaardfunctionaliteit wordt er een duidelijke organisatie van objecten gebruikt (die ook wordt weerspiegeld in de klassenaam):
  
 betreft velden en hun waarden   Entiteit 
