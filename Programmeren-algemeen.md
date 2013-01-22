@@ -24,7 +24,6 @@ Als je ontdekt dat een functie of klasse een slechte naam heeft (meestal doordat
 ### organisatie code
 De beste plaats voor functionaliteit is vaak in een bijbehorend object. Voor de meeste soorten standaardfunctionaliteit wordt er een duidelijke organisatie van objecten gebruikt (die ook wordt weerspiegeld in de klassenaam):
 <table>
-<tr><th>velden en hun waarden</th><th>Entiteit</th></tr> 
 <tr><td>entiteiten</td><td>bijbehorende (Hibernate)DataAccessHelper & ZoekFilter</td></tr>
 <tr><td>pagina's</td><td>Page (of)Panel<br>
 - CustomDataPanel voor inhoud (tabel)<br>
