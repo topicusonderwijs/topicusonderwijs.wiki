@@ -4,7 +4,7 @@
 
 # [Hibernate en databases](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Hibernate-en-databases)
 
-# Wicket
+# [Wicket](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Wicket)
 
 # Stijl en opmaak
 
