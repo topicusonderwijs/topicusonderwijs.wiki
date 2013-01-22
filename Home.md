@@ -2,7 +2,7 @@
 
 # [Programmeren algemeen](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Programmeren-algemeen)
 
-# Hibernate en databases
+# [Hibernate en databases](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Hibernate-en-databases)
 
 # Wicket
 
