@@ -1,0 +1,41 @@
+# Programmeren algemeen
+
+* http://www.infoq.com/presentations/Simple-Made-Easy (presentatie van een uur over de voordelen van mooie code)
+* boek 'Clean Code' (meerdere exemplaren zwerven rond op de afdeling) geeft een niet-zo-kort maar wel krachtig overzicht van het hoe en wat van schone OO-code.
+
+## schone code
+
+## commentaar
+Op de volgende plaatsen is commentaar essentieel:
+*    bij interfaces 
+     wat moeten functies doen?
+     hoe gaan ze om met bijzondere waarden?
+*    bij code waar je diep/lang over hebt nagedacht 
+     waarom moest dit zo? 
+     waar moet iemand aan denken bij het wijzigen?
+*    bij functies die langer zijn dan (ca) 30 regels 
+     wat is de flow van wat er in die functie gebeurt?
+
+## naamgeving
+Een goede functie/klassenaam maakt duidelijk welke functionaliteit een functie/klasse heeft - zonder meer of minder functionaliteit te suggereren dan de functie/klasse daadwerkelijk heeft.
+Als er geen naam is die die functionaliteit op die manier omschrijft, kun je door commentaar toe te voegen toch aangeven wat de functie/klasse doet.
+Als je ontdekt dat een functie of klasse een slechte naam heeft (meestal doordat hij niet doet wat je verwacht), schroom dan niet om de naam te wijzigen of commentaar toe te voegen.
+
+## organisatie code
+De beste plaats voor functionaliteit is vaak in een bijbehorend object. Voor de meeste soorten standaardfunctionaliteit wordt er een duidelijke organisatie van objecten gebruikt (die ook wordt weerspiegeld in de klassenaam):
+ 
+betreft velden en hun waarden   Entiteit 
+betreft entiteiten  	bijbehorende (Hibernate)DataAccessHelper & ZoekFilter
+betreft pagina's	Page (of)Panel
+- EduArteDataPanel voor inhoud (tabel)
+- ZoekFilterPanel voor bijbehorend zoekfilter
+- (anders een eigen panel) 
+betreft langere taken (qua code / tijd)
+- met meerdere entiteiten
+- met een enkele entiteit
+
+	
+in een Job en Jobrun
+in een aparte klasse (niet op de pagina) 
+betreft controle van waarden 	in een validator (als nested of aparte klasse)
+
