@@ -8,7 +8,7 @@
 
 # [Stijl en opmaak](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Stijl-en-opmaak)
 
-# Git
+# [Git](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Git)
 
 # Nieuwe medewerker
 
