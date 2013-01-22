@@ -5,6 +5,11 @@ Voor het overzicht en gemak hier een aantal punten op een rijtje.
 1. waar hoort, programmeer-wise, de opmaak thuis (in de CSS!)
 2. waar plaats je componenten en hoe laat je ze eruit zien
 
+Bij voorkeur gebruik je opmaak die er al is.
+Als je toch styling toevoegt, dan bij voorkeur in de css (dan is het ook te onderhouden voor onze ontwerpers).
+Overigens krijg je een foutmelding als je inline styling gebruikt.
+Styling via javascript graag alleen toevoegen om dynamische styling mogelijk te maken.
+
 ## Schrijfstijl
 Uit de stijlguide voor berichten (door Martijn Dashorst)<br>
 ### Altijd alle talen
