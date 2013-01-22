@@ -1,6 +1,6 @@
 # Topicus Onderwijs @ Github
 
-# Programmeren algemeen
+# [Programmeren algemeen](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Programmeren-algemeen)
 
 # Hibernate en databases
 
