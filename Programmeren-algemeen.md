@@ -1,6 +1,6 @@
 # Programmeren algemeen
 
-* [bugs voorkomen, defensief programmeren, presentatie van Bert Huijgen](https://docs.google.com/file/d/0B0A5h5CgE5j7VzhNSDl0UkhuYXM/edit?usp=sharing)
+* [bugs voorkomen, defensief programmeren, presentatie van Bert Huijgen](https://docs.google.com/file/d/0B0A5h5CgE5j7TmJHS3dCVERkeUE/edit?usp=sharing)
 * http://www.infoq.com/presentations/Simple-Made-Easy (presentatie van een uur over de voordelen van mooie code)
 * boek 'Clean Code' (meerdere exemplaren zwerven rond op de afdeling) geeft een niet-zo-kort maar wel krachtig overzicht van het hoe en wat van schone OO-code.
 
