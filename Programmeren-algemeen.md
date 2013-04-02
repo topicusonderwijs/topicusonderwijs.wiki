@@ -1,5 +1,6 @@
 # Programmeren algemeen
 
+* https://docs.google.com/file/d/0B0A5h5CgE5j7VzhNSDl0UkhuYXM/edit?usp=sharing bugs voorkomen, defensief programmeren, presentatie van Bert Huijgen
 * http://www.infoq.com/presentations/Simple-Made-Easy (presentatie van een uur over de voordelen van mooie code)
 * boek 'Clean Code' (meerdere exemplaren zwerven rond op de afdeling) geeft een niet-zo-kort maar wel krachtig overzicht van het hoe en wat van schone OO-code.
 
@@ -37,4 +38,3 @@ De beste plaats voor functionaliteit is vaak in een bijbehorend object. Voor de 
 in een aparte klasse (niet op de pagina)</td></tr>
 <tr><td>controle van waarden</td><td>in een validator (als nested of aparte klasse)</td></tr>
 </table>
-
