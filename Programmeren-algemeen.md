@@ -21,7 +21,7 @@ Elke class, dus ook elke entity, moet een beschrijving hebben wat dat ding voors
 
 Elke niet getter/setter public method moet een beschrijving hebben.
 
-Als een method meer dan 1 boolean paramter heeft gebruik dan geen booleans maar enums.
+Als een method meer dan 1 boolean parameter heeft gebruik dan geen booleans maar enums.
 
 Initialiseer collections en maps gelijk bij de declaratie, dus ook als dit een class property is.
 
