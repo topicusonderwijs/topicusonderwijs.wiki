@@ -9,7 +9,7 @@ Fix af en toe wat potentiele bugs, zie [Jenkins findbugs](http://batman).
 
 Schrijf geen gigantische oneliners, voorkomt hoofdpijn bij degenen die het niet zelf geschreven hebben.
 
-Een class met 1 generic type (een generic class dus) is goed, 2 is ok, meer dan 2 is ongewenst. Dit is zelden nodig en de complexiteit van de class schiet de lucht in.
+Een class met 1 generic type (een generic class dus) is goed. Twee is ok. Meer dan 2 is ongewenst, dit is zelden nodig en de complexiteit van de class schiet de lucht in.
 
 Een method doet maar 1 ding, maak methods niet onnodig lang.
 
