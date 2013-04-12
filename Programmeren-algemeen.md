@@ -23,7 +23,7 @@ Elke niet getter/setter public method moet een beschrijving hebben.
 
 Als een method meer dan 1 boolean paramter heeft gebruik dan geen booleans maar enums.
 
-Initialiseer collections en maps gelijk bij de declaratie, dus oook als dit een class property is.
+Initialiseer collections en maps gelijk bij de declaratie, dus ook als dit een class property is.
 
 Als een parameter niet null mag zijn, geef hem dan de @Nonnull annotatie. 
 Dit hoeft niet bij een collectie of map parameter want die mogen nooit null zijn (zie vorige regel).
