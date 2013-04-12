@@ -28,7 +28,7 @@ Initialiseer collections en maps gelijk bij de declaratie, dus ook als dit een c
 Als een parameter niet null mag zijn, geef hem dan de @Nonnull annotatie. 
 Dit hoeft niet bij een collectie of map parameter want die mogen nooit null zijn (zie vorige regel).
 
-Als een paramter de @Nonnull annotatie heeft, zorg er dan voor dat als je die method aanroepd dat die paramter nooit null is.
+Als een paramter de @Nonnull annotatie heeft, zorg er dan voor dat als je die method aanroept dat die parameter nooit null is.
 
 Als een method bepaalde dingen verwacht van parameters, check dit als eerste in de method, gebruik de Cobra Asserts methods (notEmpty(), notNull()).
 
