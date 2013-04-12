@@ -5,7 +5,7 @@
 * boek 'Clean Code' (meerdere exemplaren zwerven rond op de afdeling) geeft een niet-zo-kort maar wel krachtig overzicht van het hoe en wat van schone OO-code.
 
 ## coding rules (samevatting van presentatie 'bugs voorkomen, defensief programmeren')
-Fix af en toe wat potentiele bugs, zie Jenkins findbugs (http://batman/job/SOM%20-%20master%20(findbugs)/).
+Fix af en toe wat potentiele bugs, zie [Jenkins findbugs](http://batman/job/SOM%20-%20master%20(findbugs)/) .
 
 Schrijf geen gigantische oneliners, voorkomt hoofdpijn bij degenen die het niet zelf geschreven hebben.
 
