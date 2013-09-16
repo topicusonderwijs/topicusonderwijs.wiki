@@ -3,6 +3,25 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">26 augustus 2013</td>
+            <td colspan="2">
+                <h6>Best of..</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Martijn presenteerde een best of verzameling van presentaties </td>
+        </tr>
+        <tr>
+            <td>
+                
+            </td>
+            <td>
+                <i>Martijn Dashorst</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">7 januari 2013</td>
             <td colspan="2">
                 <h6>Postgres Demystified</h6>
