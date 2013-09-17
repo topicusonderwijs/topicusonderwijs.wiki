@@ -3,6 +3,27 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">16 september 2013</td>
+            <td colspan="2">
+                <h6>The Long Tail Treasure Trove</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">Learn about a slew of obscure but powerful Java libraries that you just cannot do without once you know they exist. Attention usually focus on the big projects, but there are tons of great gems that solve their little problem so well. We'll learn about more then thirty of those, that you can start using immediately! <br/>
+Open source library and technology stories tend to be focused around big, famous and established projects. Enough of Spring, Akka and Hadoop: there is much more than just the big guys! The long tail treasure trove is full of hidden gems, libraries, utilities and snippets that make developers' lives easier and provide important functionality. This talk is all about the small stuff that shaves so many hours off of development time and improves productivity by orders of magnitude.</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://vimeo.com/74415651">http://vimeo.com/74415651</a> en 
+<a href="http://static.skife.org/lttt-javazone-2013.pdf">http://static.skife.org/lttt-javazone-2013.pdf</a>
+            </td>
+            <td>
+                <i>Brian McCallister</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">26 augustus 2013</td>
             <td colspan="2">
                 <h6>Best of..</h6>
