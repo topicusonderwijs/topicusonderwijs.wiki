@@ -122,7 +122,8 @@ Als het goed is wordt de Github repository nu gekloond naar je laptop en wordt d
 
 Na het clonen dien je de 'branch.master.rebase' configuratie optie op true te zetten. Dit doe via de properties van de repository (rechter muisknop). (zie https://bugs.eclipse.org/bugs/show_bug.cgi?id=345536 voor de reden)
 
-Dit is het moment om "mvn eclipse:eclipse" uit te voeren op je vers uitgecheckte project.
+Voer eerst "mvn" uit zonder argumenten om dependencies op te halen.
+Hierna kun je  "mvn eclipse:eclipse" uitvoeren op je vers uitgecheckte project.
 
 Hierna kan je de subprojecten importeren door in Eclipse File->Import / Git->Projects from Git te kiezen. Kies je repository (is er maar 1 als je deze documentatie nodig hebt) en Import existing projects. Je krijgt nu je modules te zien waarna een druk op "Finish" je een werkend project zou moeten opleveren.
 
