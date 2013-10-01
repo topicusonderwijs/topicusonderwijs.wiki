@@ -120,7 +120,7 @@ Heb je EGit geinstalleerd ga je naar de github pagina van je project waarop je d
 Bij "Local destination" is het handig de lokale directory _in_ je workspace te kiezen (bv. /Users/pietje/workspace/projectnaam). De Eclipse mensen hebben hier iets op tegen maar hun redenering is vrij discutabel.
 Als het goed is wordt de Github repository nu gekloond naar je laptop en wordt de "master" (vergelijkbaar met SVN trunk) branch als werkkopie beschikbaar.
 
-Voer eerst "mvn" uit zonder argumenten om dependencies op te halen.
+Voer eerst "mvn" uit zonder argumenten om dependencies op te halen. Let op: je hebt maven3 hiervoor nodig.
 Hierna kun je  "mvn eclipse:eclipse" uitvoeren op je vers uitgecheckte project.
 
 Hierna kan je de subprojecten importeren door in Eclipse File->Import / Git->Projects from Git te kiezen. Kies je repository (is er maar 1 als je deze documentatie nodig hebt) en Import existing projects. Je krijgt nu je modules te zien waarna een druk op "Finish" je een werkend project zou moeten opleveren.
