@@ -3,6 +3,25 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">7 oktober 2013</td>
+            <td colspan="2">
+                <h6>Hoe je iOS test scripts kan uitvoeren of iets dergelijks</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">In de Lounge ruimte zal om 16:00 Kevin losbarsten om ons te laten zien hoe je iOS test scripts kan uitvoeren of iets dergelijks. Je hebt er software voor nodig die nog niet gereleased is (zelfs OS X Mavericks GM is nog niet voldoende) om de Apple build bots te laten werken.</td>
+        </tr>
+        <tr>
+            <td>
+                
+            </td>
+            <td>
+                <i>Kevin Rummler</i>
+            </td>
+        </tr>
+    </tbody>
+<tbody>
+        <tr>
             <td rowspan="4">16 september 2013</td>
             <td colspan="2">
                 <h6>The Long Tail Treasure Trove</h6>
