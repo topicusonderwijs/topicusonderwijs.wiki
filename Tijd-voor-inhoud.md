@@ -5,7 +5,7 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
         <tr>
             <td rowspan="4">7 juli 2014</td>
             <td colspan="2">
-                <h6>1) Usability & Voroni Diagrams</h6><br>
+                <h6>1) Usability & Voroni Diagrams</h6>
                 <h6>2) Games, My little pony & functional JavaScript</h6>
             </td>
         </tr>
@@ -13,7 +13,7 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
             <td colspan="2">
 <p>1) Even something as simple as a dropdown menu or a bar graph can introduce usability problems. From a slide out menu disappearing when a user's mouse moves a few pixels too far, to requiring NASA-like levels of precision to mouse over the right element, there are algorithms already implemented in Javascript to help us overcome these problems.</p>
 
-<p>We've been living in callback hell for almost two decades now, and no matter how many control flow libraries we submit to npm, things don't seem to be getting any better. And that's where functional programming comes in—turns out callbacks are just functions, and those academics in their ivory towers with their Haskell compilers actually encountered and solved these problems long ago. And now we can have their solutions in JS too, because of functional reactive programming. To demonstrate, I'll attempt to write a browser based game, from scratch, with ponies, using RxJS, everybody's favourite reactive library, live on stage</p> 
+<p>2) We've been living in callback hell for almost two decades now, and no matter how many control flow libraries we submit to npm, things don't seem to be getting any better. And that's where functional programming comes in—turns out callbacks are just functions, and those academics in their ivory towers with their Haskell compilers actually encountered and solved these problems long ago. And now we can have their solutions in JS too, because of functional reactive programming. To demonstrate, I'll attempt to write a browser based game, from scratch, with ponies, using RxJS, everybody's favourite reactive library, live on stage</p> 
             </td>
         </tr>
         <tr>
