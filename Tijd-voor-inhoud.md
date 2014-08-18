@@ -3,6 +3,47 @@ Deze pagina biedt een overzicht van de presentaties die als onderdeel van de dri
 <table>
 <tbody>
         <tr>
+            <td rowspan="4">18 augustus 2014</td>
+            <td colspan="2">
+                <h6>Secrets of the Chrome Dev Tools</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+<p>The Developer Tools built into Google Chrome provide powerful ways to understand, debug, and profile web applications. Most developers are familiar with its basic inspection and debugging tools, but some of its most valuable features, like the timeline and memory analysis tools, are lesser known. This talk will provide an overview of the Chrome dev tools and an in-depth demonstration of some of the lesser-known features./p> 
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="vimeo.com/53073654">vimeo.com/53073654</a>
+            </td>
+            <td>
+                <i>Patrick Dubroy</i>
+            </td>
+        </tr>
+</tbody>
+<tbody>
+        <tr>
+            <td rowspan="4">28 oktober 2013</td>
+            <td colspan="2">
+                <h6>Modern Software Development Anti-Patterns</h6>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">The Diabolical Developer and Ben Evans (the voice of reason!) return with a full length presentation of modern software development anti-patterns. This session provides a wealth of tips and tricks to free you from the chains of so call ‘modern software development best practices’. We’re not delivering software any more successfully than our forebears! So what’s really going on? Well things like Agile and Software craftsmanship certainly take you down some dangerous paths, and don’t even get us started on Java 7! You’ll learn about topics such as how to unleash the awesome power of: * Mortgage Driven Development * Turtles All The Way Down * Conference Driven Delivery * Unleash the awesome power of the FactoryFactoryManagerBuilder </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="http://parleys.com/play/5148922b0364bc17fc56c8e1/">http://parleys.com/play/5148922b0364bc17fc56c8e1/</a>
+            </td>
+            <td>
+                <i>Ben Evans & Martijn Verburg</i>
+            </td>
+        </tr>
+</tbody>
+
+<tbody>
+        <tr>
             <td rowspan="4">7 juli 2014</td>
             <td colspan="2">
                 <h6>1) Usability & Voroni Diagrams</h6>
