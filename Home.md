@@ -10,6 +10,8 @@
 
 # [Git](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Git)
 
+# [Eclipse instellen](https://github.com/topicusonderwijs/topicusonderwijs/wiki/Eclipse-ontwikkelomgeving-instellen)
+
 # [Nieuwe medewerker](https://github.com/topicusonderwijs/topicusonderwijs.github.com/wiki/Nieuwe-medewerker)
 
 # Cobra
