@@ -27,7 +27,12 @@ https://raw.githubusercontent.com/topicusonderwijs/topicusonderwijs/master/eclip
 Als je JRebel gebruikt (als je dit niet zeker weet dan gebruik je het niet!) moet je deze 3 stappen nogmaals herhalen met het volgende bestand:
 https://raw.githubusercontent.com/topicusonderwijs/topicusonderwijs/master/eclipse/eclipse-luna-jrebel.p2f
 
-### 5. Fine-tunen validators
+### 5. Installeer unlimited strength security policy
+
+* Download de policy files van http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html
+* kopieer de twee files naar de JRE die Eclipse gebruikt, onder `jre/lib/security` (of zie de README van de policy files; NB als je later een nieuwe JDK downloadt, deze files hier ook heen kopiëren)
+
+### 6. Fine-tunen validators
 Validator zijn mooi, maar kunnen standaard tijdens de build uit staan.
 **Als eclipse crasht tijdens het uitzetten van Validation:** gebruik de rechtermuisknop op het vinkje en klik op build i.p.v. het vinkje te togglen ([bug report](https://bugs.eclipse.org/bugs/show_bug.cgi?id=412826)).  
 Ga naar Window > Preferences > Validation en vink de volgende validators uit (onder de Build kolom):
@@ -38,7 +43,7 @@ Ga naar Window > Preferences > Validation en vink de volgende validators uit (on
 * XSL Validator
 * Mogelijke optimalisatie: zet je automatische refresh en build even uit (Window > Preferences > General > Workspace : vink alles uit, zet het weer aan na stap7).
 
-### 6. Importeer Maven project
+### 7. Importeer Maven project
 * Haal het project van GitHub: git clone git@github.com:topicusonderwijs/{projectnaam}.git
 * File > Import... > Maven > Existing Maven Projects
 * Browse.. naar je geclonede project folder
@@ -51,7 +56,7 @@ Ga naar Window > Preferences > Validation en vink de volgende validators uit (on
 * Daarna wordt de workspace gebuild, dit duurt ook weer even
 
 
-### 7. Bij problemen
+### 8. Bij problemen
 Als bovenstaand recept niet werkt, probeer eerst
 'mvn install -DskipTests'
 
