@@ -1,3 +1,7 @@
+*NB:* Je kan beter de instructies volgen uit [Cobra in Action](http://cobra-in-action.topicusonderwijs.nl/#_software_installeren)
+
+## De oude stappen
+
 De volgende stappen kun je te volgen om een werkende eclipse workspace te krijgen:
 
 ### 0. Zorg dat je Oracle JDK8 geïnstalleerd hebt
