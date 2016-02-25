@@ -1,4 +1,8 @@
-*NB:* Je kan beter de instructies volgen uit [Cobra in Action](http://cobra-in-action.topicusonderwijs.nl/#_software_installeren)
+# Cobra in Action heeft de canonieke beschrijving
+
+Je kan beter de instructies volgen uit [Cobra in Action](http://cobra-in-action.topicusonderwijs.nl/#_software_installeren)
+
+De instructies hieronder kan je volgen maar Cobra in Action is bedoeld voor 
 
 ## De oude stappen
 
